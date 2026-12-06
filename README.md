@@ -18,8 +18,6 @@
 
 I study how robots interpret visual information when observations are noisy, incomplete, or inconsistent over time. I use controlled experiments to identify where perception algorithms fail and test how design choices affect accuracy, tracking reliability, and computational cost.
 
-In sign language recognition, I study what happens when hands are occluded, frames are missing, or landmark coordinates are noisy. In monocular SLAM, I explore how often a tracker needs fresh depth estimates and when it can reuse existing map points.
-
 ## Research Experience
 
 <p align="center"><img width="900" src="assets/experience.svg" alt="Research experience"></p>
