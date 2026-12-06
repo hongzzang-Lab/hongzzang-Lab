@@ -22,10 +22,14 @@ In sign language recognition, I study what happens when hands are occluded, fram
 
 ## Research Experience
 
-| Period | Affiliation | Role and focus |
-|---|---|---|
-| 2024 – Present | EASY Lab, Kwangwoon University | Undergraduate researcher working on landmark-based recognition and efficient visual perception |
-| Summer 2026 | GIST AILAB | Research intern studying object identity and changes in object state across observations |
+<p align="center"><img width="900" src="assets/experience.svg" alt="Research experience"></p>
+
+<details><summary>Text version</summary>
+
+- 2024 – Present — EASY Lab, Kwangwoon University — Undergraduate researcher working on landmark-based recognition and efficient visual perception
+- Summer 2026 — GIST AILAB — Research intern studying object identity and changes in object state across observations
+
+</details>
 
 ## Publications
 
@@ -46,13 +50,19 @@ I investigate when restoring missing landmarks or adding derived features improv
 
 ## Selected Projects
 
-| Project | What I explored |
-|---|---|
-| [Sign Language Landmark Research](https://github.com/hongzzang-Lab/sign-language-landmark-research) | How occlusion, coordinate noise, and missing frames affect landmark-based sign recognition. |
-| [Mini-KFSLAM](https://github.com/hongzzang-Lab/keyframe-slam) | Reimplemented the SLAM-MER front end and compared depth updates, map queries, and tracking reliability across 840 ablation runs. |
-| [BlindGuard-X](https://github.com/hongzzang-Lab/BlindGuard-X) | Combined roadside pedestrian tracking on a Raspberry Pi 5 with vehicle motion to direct warnings to the driver at risk. Evaluated in CARLA and on public tracking datasets. |
-| [M.O.S. · Map of Safety](https://github.com/hongzzang-Lab/MOS-Map-of-Safety) | Used monocular vision and bird’s-eye mapping to incorporate obstacles into pedestrian route planning. |
-| [RoboArena](https://github.com/hongzzang-Lab/RoboArena) | Industry collaboration on a vision-based territory capture game for teaching robotics with quadruped robots. |
-| [K1 Mission Race](https://github.com/hongzzang-Lab/k1-mission-race-rl) | Humanoid locomotion with reinforcement learning in Isaac Lab and policy transfer to MuJoCo. |
+<p align="center"><img width="900" src="assets/projects.svg" alt="Selected projects"></p>
+
+[Sign Language Landmark Research](https://github.com/hongzzang-Lab/sign-language-landmark-research) · [Mini-KFSLAM](https://github.com/hongzzang-Lab/keyframe-slam) · [BlindGuard-X](https://github.com/hongzzang-Lab/BlindGuard-X) · [M.O.S. · Map of Safety](https://github.com/hongzzang-Lab/MOS-Map-of-Safety) · [RoboArena](https://github.com/hongzzang-Lab/RoboArena) · [K1 Mission Race](https://github.com/hongzzang-Lab/k1-mission-race-rl)
+
+<details><summary>Text version</summary>
+
+- [Sign Language Landmark Research](https://github.com/hongzzang-Lab/sign-language-landmark-research) — How occlusion, coordinate noise, and missing frames affect landmark-based sign recognition.
+- [Mini-KFSLAM](https://github.com/hongzzang-Lab/keyframe-slam) — Reimplemented the SLAM-MER front end and compared depth updates, map queries, and tracking reliability across 840 ablation runs.
+- [BlindGuard-X](https://github.com/hongzzang-Lab/BlindGuard-X) — Combined roadside pedestrian tracking on a Raspberry Pi 5 with vehicle motion to direct warnings to the driver at risk. Evaluated in CARLA and on public tracking datasets.
+- [M.O.S. · Map of Safety](https://github.com/hongzzang-Lab/MOS-Map-of-Safety) — Used monocular vision and bird’s-eye mapping to incorporate obstacles into pedestrian route planning.
+- [RoboArena](https://github.com/hongzzang-Lab/RoboArena) — Industry collaboration on a vision-based territory capture game for teaching robotics with quadruped robots.
+- [K1 Mission Race](https://github.com/hongzzang-Lab/k1-mission-race-rl) — Humanoid locomotion with reinforcement learning in Isaac Lab and policy transfer to MuJoCo.
+
+</details>
 
 [Earlier robotics work · SEAL](https://github.com/hongzzang-Lab/SEAL-Smart-Enhanced-Assistive-Locomotion)

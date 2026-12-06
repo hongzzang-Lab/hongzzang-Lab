@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="546" viewBox="0 0 960 546" font-family="Arial, sans-serif" font-size="19" fill="#17202a"><rect width="960" height="546" fill="#ffffff" stroke="#cbd1d8" stroke-width="2"/><text x="17" y="33" font-weight="700">Project</text>
+<path d="M255 0v52" stroke="#cbd1d8"/><text x="272" y="33" font-weight="700">What I explored</text>
+<path d="M0 52H960" stroke="#cbd1d8"/><text x="17" y="85" font-weight="700">Sign Language</text>
+<text x="17" y="111" font-weight="700">Landmark Research</text>
+<path d="M255 52v78" stroke="#cbd1d8"/><text x="272" y="85" font-weight="400">How occlusion, coordinate noise, and missing frames affect</text>
+<text x="272" y="111" font-weight="400">landmark-based sign recognition.</text>
+<path d="M0 130H960" stroke="#cbd1d8"/><text x="17" y="176" font-weight="700">Mini-KFSLAM</text>
+<path d="M255 130v78" stroke="#cbd1d8"/><text x="272" y="163" font-weight="400">Reimplemented the SLAM-MER front end and compared depth updates,</text>
+<text x="272" y="189" font-weight="400">map queries, and tracking reliability across 840 ablation runs.</text>
+<path d="M0 208H960" stroke="#cbd1d8"/><text x="17" y="267" font-weight="700">BlindGuard-X</text>
+<path d="M255 208v104" stroke="#cbd1d8"/><text x="272" y="241" font-weight="400">Combined roadside pedestrian tracking on a Raspberry Pi 5 with</text>
+<text x="272" y="267" font-weight="400">vehicle motion to direct warnings to the driver at risk.</text>
+<text x="272" y="293" font-weight="400">Evaluated in CARLA and on public tracking datasets.</text>
+<path d="M0 312H960" stroke="#cbd1d8"/><text x="17" y="345" font-weight="700">M.O.S. · Map of</text>
+<text x="17" y="371" font-weight="700">Safety</text>
+<path d="M255 312v78" stroke="#cbd1d8"/><text x="272" y="345" font-weight="400">Used monocular vision and bird’s-eye mapping to incorporate</text>
+<text x="272" y="371" font-weight="400">obstacles into pedestrian route planning.</text>
+<path d="M0 390H960" stroke="#cbd1d8"/><text x="17" y="436" font-weight="700">RoboArena</text>
+<path d="M255 390v78" stroke="#cbd1d8"/><text x="272" y="423" font-weight="400">Industry collaboration on a vision-based territory capture game</text>
+<text x="272" y="449" font-weight="400">for teaching robotics with quadruped robots.</text>
+<path d="M0 468H960" stroke="#cbd1d8"/><text x="17" y="514" font-weight="700">K1 Mission Race</text>
+<path d="M255 468v78" stroke="#cbd1d8"/><text x="272" y="501" font-weight="400">Humanoid locomotion with reinforcement learning in Isaac Lab and</text>
+<text x="272" y="527" font-weight="400">policy transfer to MuJoCo.</text>
+<path d="M0 546H960" stroke="#cbd1d8"/></svg>
